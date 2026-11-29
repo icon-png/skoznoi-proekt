@@ -32,4 +32,4 @@ describe('authenticate', () => {
     });
     expect(result.success).toBe(false);
   });
-});ы
+});
